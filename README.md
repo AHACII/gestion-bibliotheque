@@ -16,12 +16,13 @@ Prérequis : Python 3.9 ou supérieur.
 ```bash
 python -m bibliotheque.main
 ```
+## Fonctionalités
 
-## Fonctionnalités
+ - Ajout et recherche de livres
+ - Recherche par titre, auteur et ISBN
+ - Suppression d'un livre par ISBN
+ - Sauvegarde et chargement du catalogue au format JSON
 
-- Ajout et recherche de livres
-- Recherche par titre, auteur et ISBN
-- Sauvegarde et chargement du catalogue au format JSON
 
 ## Contribuer
 
